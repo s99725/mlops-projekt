@@ -1,0 +1,4 @@
+[core]
+    remote = lokalny
+['remote "lokalny"']
+    url = D:/Studia/ii/SEM2/Infrastruktura i architektura chmurowa dla systemów sztucznej inteligencji/lab
