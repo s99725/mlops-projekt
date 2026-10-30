@@ -1,8 +1,5 @@
 .venv/
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
-mlruns/
-.env
-.vscode
-mlartifacts/
+/data/**
+!/data/**/
+!/data/**/*.dvc
