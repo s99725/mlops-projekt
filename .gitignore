@@ -3,3 +3,6 @@ __pycache__/
 /data/**
 !/data/**/
 !/data/**/*.dvc
+.vscode
+.ruff_cache
+.pytest_cache
